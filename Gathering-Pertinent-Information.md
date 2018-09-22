@@ -36,3 +36,50 @@ Yes, we have gone through several DIY projects on the internet. These have given
 
 ## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details include working principle, constructions, interaction aspects).
 
+A robot is an electro-mechanical machine or artificial intelligent machine guided by a computer program. The Robot Institute of America and Robot Industries Association defines robot as a “programmable, multi-function manipulator designed to move material, parts, tools or special devices through variable programmed motions for the performance of variety of tasks”. In simple words, it is a machine with a degree of artificial intelligence, operated under the control of a mini or micro-computer.
+
+Robotics is an element of the science of automation. It uses machines intelligence, which can be taught to compensate for varying conditions of operation. 
+
+Different parts of a robot:
+
+ Controller,
+ Manipulator,
+ Gripper or end effector,
+ Power supply or energy source and
+ Data acquisition system (vision sensors system).
+
+Mechanical or cam logic type controller: The early robots were point to point motion devices and were used in robotic systems. It was not possible to programme them. The purpose of robot arm control was to maintain the dynamic response of the manipulator as per the pre-specified objective through mechanical linkage and cam.
+
+Pneumatic or air logic controller: Such controller is used for pick and place robots, where the simplicity of the tasks to perform is the low cost advantage of the robot. There is absolutely no fire or pollution hazard from this type of robot.
+The normal air that factory employees breathe is drawn in from around compressor site. It is dried, filtered and lubricated after compression
+
+**(a)Hydraulic type system:** This type of controller is used for robots that must move large or heavy loads. Such loads rarely need to be placed with extreme accuracy, e.g., stacking and palletizing might be tasks included in this group.
+
+**(b)Electrical or electronic type:** This type of control is convenient, clean, quiet, reasonably fast, and used on nearly all assembly robots that require close tolerance accuracy. Their power/weight ratio is being continually improved, as is their speed/weight ratio. These 
+improvements are due to new configurations and materials and the use of direct-drive motors.
+
+**(c)Programmable controller:** It is like the mechanical or pneumatic logic type controller for point to point pick and place function, but this function is obtained through a program.
+
+**(d)Micro process based controller:** This type of controller uses a 16-bit or 32-bit microprocessor and works as a multiprocessor system for coordinate transformation or dynamic compensation of the robot arm. Such a controller ensures proper execution of manipulator for attaining the sequences defined by the program.
+
+**(e)Mini computer based controller:** In such a controller the output from a small, computer is fed in to a specialised electronic control circuit to control the installed, robot’s manipulator. The example of such a controller is computer control of a blast furnace.
+
+**(f)Manipulator:** The manipulator in the present case is the entire mechanism of the robot that provides movement of any degree of freedom. Therefore it consists of base, arm and gripper.
+
+**(g)Grippers and end effectors:** The gripper is similar to the human hand. Just as the hand grasps the tool to perform the work, the gripper secures the robot’s work piece while the operation is being performed. The shape of the gripper is determined by the task it has to perform. Two-pronged or general grippers are used to pick up cylindrical and cubic objects. Three-pronged grippers are used on spherical objects, and specialised grippers can be designed for unique tasks. Some grippers are equipped with a sense of touch also.
+
+### Sensors
+
+If robots are to become more effective for industrial work and other tasks these must be provided with the ability to ‘see’ and ‘to feel’.
+
+For almost all industrial robots visual and feel, i.e., ‘touch’ information, if provided will suffice to a greater extent of artificial intelligence to robots which will include distance, orientation, shape, surface, etc. Thus provision of sensors on robots will equip them with greater degree of decision making capability. (For different types of sensors see 
+
+### Source of Power and Drives
+
+There are three types of sources of power devices for robotic systems. These are: pneumatic; hydraulic or electro hydraulic; and electric.
+
+Pneumatic power is source used for pick-n-place robots where simple tasks are to be performed by the robot at low cost of operation.
+
+Hydraulic drives are used for heavy loads with no absolute accuracy, e.g., stacking and palletizing task, paint spraying and gluing.
+
+Electric power drives are quite clean, quiet, reasonably fast and are used for robots that require close tolerance accuracy. Use of direct drive motors on robots improve power/weight and speed/weight ratio.
