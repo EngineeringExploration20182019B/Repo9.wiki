@@ -132,7 +132,7 @@ Servo motor|1|300|300
 
 References:
 
-[1] Jessica Evelyn, demonstrates the uses of GITA,  https://www.youtube.com/watch?v=gbpmJFsPwr4 . 
+[1] Jessica Evelyn, demonstrates the uses of GITA,  https://www.youtube.com/watch?v=gbpmJFsPwr4 
 
 [2] BigRentz, 8000 lbs, 42 ft, Telescopic Forklift.
 
