@@ -72,14 +72,41 @@ improvements are due to new configurations and materials and the use of direct-d
 
 If robots are to become more effective for industrial work and other tasks these must be provided with the ability to ‘see’ and ‘to feel’.
 
-For almost all industrial robots visual and feel, i.e., ‘touch’ information, if provided will suffice to a greater extent of artificial intelligence to robots which will include distance, orientation, shape, surface, etc. Thus provision of sensors on robots will equip them with greater degree of decision making capability. (For different types of sensors see 
+For almost all industrial robots visual and feel, i.e., ‘touch’ information, if provided will suffice to a greater extent of artificial intelligence to robots which will include distance, orientation, shape, surface, etc. Thus provision of sensors on robots will equip them with greater degree of decision making capability. 
 
-### Source of Power and Drives
+## 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
-There are three types of sources of power devices for robotic systems. These are: pneumatic; hydraulic or electro hydraulic; and electric.
+There are many cargo carrier devices used in real life. They are a wide range of varieties of works that are done by these devices. Some examples are:
 
-Pneumatic power is source used for pick-n-place robots where simple tasks are to be performed by the robot at low cost of operation.
+(1)This is a cargo crane used in the ports for lifting materials from container ships to the docks. This can lift heavy materials reducing time and human effort. 
 
-Hydraulic drives are used for heavy loads with no absolute accuracy, e.g., stacking and palletizing task, paint spraying and gluing.
+![](https://pasteboard.co/HFaWRpF.png)
 
-Electric power drives are quite clean, quiet, reasonably fast and are used for robots that require close tolerance accuracy. Use of direct drive motors on robots improve power/weight and speed/weight ratio.
+(2)Heavy industrial carriers : These machines are used to move heavy industrial products from one place to another within the factory.
+
+
+
+(3)Multi-structural Building Construction: These Cranes are used to carry the heavy constructive parts to any floor.
+
+
+
+## 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+**{A}Local market places :**
+
+(1)Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+
+(2)Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+
+(3)Core Technologies : Near court circle, Dharwad
+
+**{B} Online market places:**
+
+(1)Amazon india
+
+(2)Flipkart
+
+(3)Ebay
+
+## 8.Calculate cost estimation for the existing solution.
+
