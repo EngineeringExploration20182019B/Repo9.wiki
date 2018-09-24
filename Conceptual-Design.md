@@ -1,0 +1,21 @@
+## For the choosen need statement, write the problem defination
+
+Design a Cargo Robot that can transfer cargo from one multi-storage building to another.The robot should be cost efficient.
+It must be able to work on any kind of surfaces and be am automaticallly operatd portable device. The cost of building the robot should not exceed rs 3000. The body of the device should be made up of metal only to increase its durability. It should not cause sound pollution. The robot should be able to carry 1kg of weight. The colour of the cargo robot should be such that it should be visible during night. It must have an arm that can cover a distance of 50cm.It must have a provision for displaying the weight of cargo. It should have sound producing mechanism to signal any warning about system. It has to adjust its elevation according tp floor of cargo .LED light to indicate work during night.
+
+## Function Structure
+
+Usercase 1|Subfunction List|
+----------|----------------|
+Lifting the cargo| 1. Placing the cago|
+                 | 2. raising the arm towards a particular height| 
+
+
+
+## Lists of Inputs, outputs of the system and represent black box model
+Serial.NO|Inputs|Outputs|
+---------|------|-------|
+01|Cargo|Cargo|
+02 |Electricity |Energy
+03 |Destination| Beep Signal
+04| Direction and Height|
