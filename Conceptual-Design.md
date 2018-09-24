@@ -5,11 +5,11 @@ It must be able to work on any kind of surfaces and be am automaticallly operatd
 
 ## Function Structure
 
-Usercase 1|Subfunction List|
-----------|----------------|
-Lifting the cargo| 1. Placing the cago|
-                 | 2. raising the arm towards a particular height| 
-
+Serial No.|Usercase 1|Subfunction List|
+----------|----------|----------------|
+01|Lifting the cargo| 1. Placing the cago 2. raising the arm towards a particular height|
+02|Movemnet of Cargo to another buildin|1.Recognizing the floor on which the cargo is to be dropped. 2.Movement of the cargo towards the foor|
+03|Dropping the cargo to specified Floor|1.Movement of cargo is stopped after reaching the specified floor. 2.Lowering the cargo towards the floor. 3.Placing the cargo|
 
 
 ## Lists of Inputs, outputs of the system and represent black box model
