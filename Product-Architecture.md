@@ -48,10 +48,18 @@ Cost Efficiency|+|It is cheaper than the datum as the components are available e
 Working Surfaces|-|It can work only on plane surfaces.
 Portability|-|It is heavy so it cannot be taken everywhere.
 
+<a href="http://tinypic.com?ref=zvsi68" target="_blank"><img src="http://i65.tinypic.com/zvsi68.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 
+Step 4. Identify interactions between sub systems
 
+What All interactions to be considered:
 
+1.Material Interactions: lifter crane from one building to other.
 
+2.Energy Interactions: mechanical energy that is used in lifting the cargo and moving it to another and electrical energy that drives it.
 
+3.Data Interactions: information like initial position and final position
+
+4.Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems
