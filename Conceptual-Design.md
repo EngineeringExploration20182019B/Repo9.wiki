@@ -22,3 +22,5 @@ Serial.NO|Inputs|Outputs|
 04| Direction and Height|
 ## Black box
 ![](https://user-images.githubusercontent.com/42278248/46532352-09e2cc80-c8be-11e8-9b3a-dbbadaefc993.jpeg)
+## Glass box
+![](https://user-images.githubusercontent.com/42278248/46532409-4ca4a480-c8be-11e8-940a-cdc3ace20745.jpeg)
