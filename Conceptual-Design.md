@@ -17,5 +17,6 @@ Serial.NO|Inputs|Outputs|
 ---------|------|-------|
 01|Cargo|Cargo|
 02 |Electricity |Energy
-03 |Destination| Beep Signal
+03|Destination| Beep Signal
 04| Direction and Height|
+## Black box
