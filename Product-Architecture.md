@@ -63,3 +63,7 @@ What All interactions to be considered:
 3.Data Interactions: information like initial position and final position
 
 4.Spatial Interactions: Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems
+## clustering of Sub functions performed by each subsystem
+![](https://ibb.co/jDOYPK)
+## Component Hierarchy
+![](https://ibb.co/kXsMBz)
